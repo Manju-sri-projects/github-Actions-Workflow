@@ -11,6 +11,10 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
+      
+      - name: Welcome
+        run: echo "Hello Welcome you all!"
+      
       - name: Welcome Message
         run: echo "Hello from GitHub Actions!"
 
